@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router-dom';
+import styles from './Header.module.css';
 
 const menu = [
     {section: 'Головна', href: '/'},
@@ -11,8 +12,11 @@ const menu = [
 function Header() {
     return (
         <header>
-            <h1>НАУКОВІ КОНФЕРЕНЦІЇ</h1>
-            <nav>
+            <div className={styles.heading}>
+                <h1>CONFERENCE <span>HUB</span></h1>
+                <h2>наукові конференції</h2>
+            </div>
+            <nav className={styles.menu}>
                 <ul>
                     {
                         menu.map((item, index) => <li key={index}><NavLink to={item.href}>{item.section}</NavLink></li>)

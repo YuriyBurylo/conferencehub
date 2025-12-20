@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import styles from './Conferences.module.css'
 
 function Conferences() {
     const conferenceList = [
@@ -7,7 +8,7 @@ function Conferences() {
         {title: 'Ukrainian economic conference', venue: 'Vinnitsa', date: '2026-03-10', href: 'www.google.com' }
     ];
     return (
-        <div>
+        <div className={styles.conferences}>
             <ul>
                 {
                     conferenceList.map((item, index) => <li key={index}><Link to={item.href}>{item.title}, місце проведення: {item.venue}, дата проведення: {item.date}</Link></li>)

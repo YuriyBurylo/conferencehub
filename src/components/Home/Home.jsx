@@ -1,8 +1,9 @@
+import styles from './Home.module.css';
 function Home() {
     return (
-        <>
-        <h1>Conference Hub!</h1>
-        </>
+        <div className={styles.home}>
+        <h1 className={styles.heading}>Wellcome to the Conference Hub!</h1>
+        </div>
     )
 }
 

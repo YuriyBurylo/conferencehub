@@ -1,0 +1,43 @@
+
+.heading {
+    padding: 8px;
+    background-color: #3F72AF;
+    text-align: center;
+}
+
+.heading h1 {
+    color: #112D4E;
+    letter-spacing: 0.2rem;
+}
+
+.heading h2 {
+    color: #DBE2EF;
+    letter-spacing: 0.1rem;
+}
+
+
+.menu {
+    background-color: #112D4E;
+    padding: 8px;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+.menu a {
+    color: #DBE2EF;
+}
+
+.menu li {
+    transition: all .2s .1s ease-out;
+}
+
+.menu li:hover {
+    transform: scale(1.2);
+}
+
+.menu a:active {
+    color: goldenrod;
+}
